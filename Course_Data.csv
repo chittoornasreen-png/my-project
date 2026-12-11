@@ -1,0 +1,9 @@
+Name,Course_Code__c,Category__c,List_Price__c,Duration_Hours__c
+Salesforce Administrator,SF-ADM,Salesforce,45000,40
+Salesforce Developer,SF-DEV,Salesforce,60000,80
+Excel & Power BI,DA-EXL,Data Analytics,28000,120
+Python for Data Analysis,DA-PY,Data Analytics,35000,40
+Front-End Web Development,WD-FE,Web Development,32000,80
+Full-Stack Web Development,WD-FS,Web Development,48000,40
+AWS Cloud Practitioner,CL-AWS,Cloud Computing,30000,60
+Azure Fundamentals,CL-AZ,Cloud Computing,26000,120
